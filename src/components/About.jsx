@@ -63,17 +63,20 @@ export default function About() {
             style={{
               position: "relative",
               zIndex: 1,
-              aspectRatio: "4 / 4.6",
+              width: "100%",
+              maxWidth: 560,
+              aspectRatio: "2 / 3",
               borderRadius: 16,
               overflow: "hidden",
               border: "1px solid var(--border)",
               boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
+              margin: "0 auto",
             }}
           >
             <img
               src="/founder.png"
               alt={about.founder.name}
-              style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top center", display: "block" }}
+              style={{ width: "100%", height: "100%", objectFit: "contain", objectPosition: "center", display: "block", background: "#100e0b" }}
             />
           </div>
         </div>
